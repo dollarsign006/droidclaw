@@ -76,7 +76,7 @@ dependencies:
   # drift is async-only, the sync get()/getOrCreate() contract needs it.
   sqlite3: ^2.9.4
   sqlite3_flutter_libs: ^0.5.41
-  flutter_onnxruntime: ^1.8.0
+  flutter_onnxruntime: ^1.8.5
   dart_sentencepiece_tokenizer: ^1.3.2
   background_downloader: ^9.5.5
   crypto: ^3.0.7
