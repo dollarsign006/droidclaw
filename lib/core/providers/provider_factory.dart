@@ -58,7 +58,7 @@ class ProviderFactory {
         'openrouter' => AppConstants.defaultModel,
         'openai' => 'gpt-4o',
         'groq' => 'llama-3.3-70b-versatile',
-        'gemini' => 'gemini-2.0-flash',
+        'gemini' => 'gemini-3.8-flash',
         _ => 'gpt-4o',
       };
 }
